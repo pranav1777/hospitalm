@@ -9,7 +9,6 @@ import hospital.Services.AppointmentService;
 
 import java.time.LocalDate;
 
-@RestController
 @RequestMapping("api/v1/appointments")
 @RequiredArgsConstructor
 public class AppointmentController {
